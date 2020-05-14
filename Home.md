@@ -18,11 +18,11 @@
 * 검색 함수 구현 : (2020.05.09 ~ 2020.05.14)
 ### 소유자
 #### (2020.05.01 ~ 2020.05.08)
-* Repo owner : 백승준(https://github.com/HDSeungJun/CRUD_mini_project)
-* Repo contributor : 박수은 (https://github.com/SUEUN-PARK/CRUD_mini_project)
+* [Repo owner : 백승준](https://github.com/HDSeungJun/CRUD_mini_project)
+* [Repo contributor : 박수은] (https://github.com/SUEUN-PARK/CRUD_mini_project)
 #### (2020.05.09 ~ 2020.05.14)
-* Repo owner : 박수은 (https://github.com/SUEUN-PARK/mini_project)
-* Repo contributor : 백승준 (https://github.com/HDSeungJun/mini_project)
+* [Repo owner : 박수은] (https://github.com/SUEUN-PARK/mini_project)
+* [Repo contributor : 백승준] (https://github.com/HDSeungJun/mini_project)
 
 ## 역할분담
 * 박수은 : 메뉴, 조회, 삭제, 저장, 검색(이름, 성별, 지역) 함수 구현
