@@ -1,7 +1,7 @@
 # CRUD mini_project
 ## 주제 : 코로나19 확진자 명단 관리
 
-## 취지 
+## 동기
 #### 작년 겨울까지만 해도 대수롭지 않게 여겼던 코로나19는 전 세계적으로 확산됨에 따라 사회적 거리두기와 같이 일상생활에도 변화를 가져왔다.
 #### 이런 상황에서 코로나19 확진자들의 명단을 파악할 수 있는 CRUD 프로그램을 만들어 관리하면 도움이 될 것이라 생각하여 주제를 이와 같이 정하였다.
 
@@ -14,19 +14,19 @@
 * 박수은 : 21900280@handong.edu
 * 백승준 : 21900346@handong.edu
 ### 일정
-* CRUD, 파일 저장 로딩 함수 구현 : (2020.05.01 ~ 2020.05.08)
+* CRUD, 파일, 저장, 로딩 함수 구현 : (2020.05.01 ~ 2020.05.08)
 * 검색 함수 구현 : (2020.05.09 ~ 2020.05.14)
 ### 소유자
 #### (2020.05.01 ~ 2020.05.08)
-* Repo owner : 백승준
-* Repo contributor : 박수은
+* Repo owner : 백승준(https://github.com/HDSeungJun/CRUD_mini_project)
+* Repo contributor : 박수은 (https://github.com/SUEUN-PARK/CRUD_mini_project)
 #### (2020.05.09 ~ 2020.05.14)
-* Repo owner : 박수은
-* Repo contributor : 백승준
+* Repo owner : 박수은 (https://github.com/SUEUN-PARK/mini_project)
+* Repo contributor : 백승준 (https://github.com/HDSeungJun/mini_project)
 
 ## 역할분담
-* 박수은 : 메뉴, 조회, 삭제, 저장 함수 구현
-* 백승준 : header file 관리, 추가, 수정, 로딩 구현
+* 박수은 : 메뉴, 조회, 삭제, 저장, 검색(이름, 성별, 지역) 함수 구현
+* 백승준 : header file 관리, 추가, 수정, 로딩, 검색(나이, 확진일, 격리시설, 국내감염여부) 구현
 
 ## 파일
 ### corona.h
